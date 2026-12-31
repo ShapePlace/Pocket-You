@@ -48,9 +48,9 @@ repositories {
 }
 
 ext {
-    appId = 'org.catrobat.catroid'
+    appId = 'github.shapeplace.pocketyou'
     appName = '@string/app_name'
-    manifestAppName = '@string/app_name'
+    manifestAppName = 'Pocket You'
     manifestAppIcon = '@mipmap/ic_launcher'
 
     defaultGoogleServerClientId =
