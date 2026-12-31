@@ -2,13 +2,13 @@
 
 Робоча гілка: `pocket-you`. Гілка `develop` лишається без змін.
 
+## Зроблено
+- Контрольна збірка (`.github/workflows/pocket-you-build.yml`) проходить.
+- Іконка Pocket You в `catroid/src/main/res`.
+
 ## Зараз
-- Перший крок: контрольна debug-збірка без змін у застосунку (`.github/workflows/pocket-you-build.yml`).
+- Назва та ID у `catroid/build.gradle`: `appId = 'github.shapeplace.pocketyou'`, `manifestAppName = 'Pocket You'`.
 
-## Далі (по одному кроку, після успішної збірки)
-1. Іконка з дизайн-набору (тільки XML, бо minSdk 28).
-2. Зелена палітра (seed #4CAF50).
-3. Екран запуску.
-
-## Важливо
-- Набір зроблений під Compose, а проєкт на Views: `Theme.kt`, `Type.kt`, `Shape.kt` напряму не підходять.
+## Далі
+1. Зелена палітра (seed #4CAF50).
+2. Екран запуску.
