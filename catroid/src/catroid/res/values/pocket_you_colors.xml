@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pocket You: зелена темна палітра, перекриває кольори з main для flavor catroid -->
+<resources>
+    <color name="toolbar_background">#1D211B</color>
+    <color name="app_background">#10140F</color>
+    <color name="button_background">#235024</color>
+    <color name="button_bottom_bar">#235024</color>
+    <color name="button_border_top">#424940</color>
+    <color name="accent">#A1D39A</color>
+    <color name="view_holder_item_title">#BCF0B4</color>
+    <color name="brick_field_highlight">#A1D39A</color>
+    <color name="snackbar">#FF3B6939</color>
+    <color name="separator">#424940</color>
+    <color name="formula_editor_compute_button">#3B6939</color>
+    <color name="formula_editor_compute_button_pressed">#4F7F4C</color>
+    <color name="formula_editor_toggle_functions_button">#3B6939</color>
+    <color name="formula_editor_toggle_functions_button_pressed">#4F7F4C</color>
+    <color name="formula_editor_category_button">#3B6939</color>
+    <color name="formula_editor_category_button_pressed">#4F7F4C</color>
+    <color name="formula_editor_number_button">#272B25</color>
+    <color name="formula_editor_number_button_pressed">#363A34</color>
+    <color name="stage_dialog_maximize_button_background">#CC235024</color>
+    <color name="turquoise_play_line">#FF4CAF50</color>
+</resources>
