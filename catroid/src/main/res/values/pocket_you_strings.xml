@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pocket_recent_projects">Recent Projects</string>
+    <string name="pocket_no_recent">Your other recent projects will appear here</string>
+
+    <style name="PocketFabShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>
