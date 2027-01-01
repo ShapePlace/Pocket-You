@@ -3,12 +3,17 @@
 Робоча гілка: `pocket-you`. Гілка `develop` лишається без змін.
 
 ## Зроблено
-- Контрольна збірка (`.github/workflows/pocket-you-build.yml`) проходить.
-- Іконка Pocket You в `catroid/src/main/res`.
-
-## Зараз
-- Назва та ID у `catroid/build.gradle`: `appId = 'github.shapeplace.pocketyou'`, `manifestAppName = 'Pocket You'`.
+- Debug-збірка в GitHub Actions (`.github/workflows/pocket-you-build.yml`).
+- Назва, ID (`github.shapeplace.pocketyou`), іконка, логотип.
+- Зелена палітра та зелене меню паузи.
+- Вимкнено примусову темну тему (MIUI).
 
 ## Далі
-1. Зелена палітра (seed #4CAF50).
+1. Головний екран за макетом: нещодавні проєкти (до 6) замість спільноти.
 2. Екран запуску.
+
+## Макети
+- Головний, New Project, перший екран Pocket Paint (Welcome).
+
+## Не забути
+- **Pocket Paint**: окрема бібліотека (Paintroid), а не код цього репозиторію. Решту його екранів поки не дизайнимо.
