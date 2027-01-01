@@ -24,6 +24,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
 
     <style name="Catroid" parent="Theme.MaterialComponents.NoActionBar.Bridge">
+    <item name="android:forceDarkAllowed">false</item>
 
         <!-- Colors -->
         <item name="android:windowBackground">@color/app_background</item>
